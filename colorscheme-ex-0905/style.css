@@ -1,0 +1,207 @@
+:root {
+  --cor-pri: #ee2211;
+  --cor-pri-esc: #900;
+  --fundo-pri: #f7f7f7;
+  --fundo-sec: #ffffff;
+  --texto-pri: #000000;
+  --subtitulo: rgba(0, 0, 0, 0.2);
+  --onda: url("img/onda-clara.svg");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo-pri: #111111;
+    --fundo-sec: #000000;
+    --texto-pri: #ffffff;
+    --subtitulo: rgba(255, 255, 255, 0.2);
+    --onda: url("img/onda-escura.svg");
+  }
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fundo-pri);
+  display: grid;
+  gap: 60px;
+  justify-items: center;
+  margin: 0px;
+  margin-top: 60px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+header {
+  display: grid;
+  justify-items: center;
+  gap: 60px;
+}
+
+ul {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu a {
+  display: block;
+  text-decoration: none;
+  background-color: var(--fundo-sec);
+  padding: 1rem 2rem;
+  color: var(--texto-pri);
+  border: 2px solid var(--fundo-sec);
+  border-radius: 4px;
+}
+
+.menu a:hover {
+  border-color: #ee2211;
+}
+
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1000px;
+}
+
+.descricao {
+  background: var(--fundo-sec);
+  display: grid;
+  align-content: center;
+  justify-items: end;
+  padding: 40px;
+  gap: 20px;
+  text-align: right;
+  position: relative;
+  color: var(--texto-pri);
+}
+
+.descricao::after {
+  content: "";
+  position: absolute;
+  height: 4px;
+  width: 60px;
+  background: #ee2211;
+  top: 30px;
+  right: -30px;
+}
+
+.btn {
+  text-decoration: none;
+  background: #ee2211;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background: var(--cor-pri-esc);
+}
+
+.bikcraft {
+  max-width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.titulo-vantagens {
+  font-size: 4rem;
+  color: var(--subtitulo);
+  align-self: center;
+  text-align: right;
+  padding: 40px;
+  background-image: var(--onda);
+}
+
+.vantagens {
+  padding: 40px;
+  background: var(--fundo-sec);
+}
+
+.vantagens-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 20px;
+  padding: 20px;
+  border-left: 4px solid transparent;
+  color: var(--texto-pri);
+}
+
+.vantagens-item:nth-child(odd) {
+  background: var(--fundo-pri);
+}
+
+.vantagens-item:hover {
+  border-color: #ee2211;
+}
+
+.vantagens-item p {
+  grid-column: 2;
+}
+
+.footer {
+  background: var(--fundo-sec);
+  width: 100%;
+  padding: 40px;
+  text-align: center;
+  box-sizing: border-box;
+  color: var(--texto-pri);
+}
+
+@media (max-width: 1000px) {
+  .conteudo-vantagens {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-vantagens {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    gap: 30px;
+    margin-top: 20px;
+  }
+
+  .header {
+    gap: 30px;
+  }
+
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .descricao {
+    text-align: left;
+    justify-items: start;
+  }
+
+  .descricao::after {
+    display: none;
+  }
+
+  .titulo-vantagens {
+    font-size: 3rem;
+  }
+}
