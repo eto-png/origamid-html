@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 50px;
+}
+
+h1 {
+  text-align: center;
+}
+
+div {
+  background: #111;
+  margin: 20px;
+  padding: 30px;
+  border-radius: 4px;
+  color: white;
+}
+
+h2 {
+  margin: 0;
+}
+
+p {
+  color: #b2b2b2;
+}
+
+span {
+  color: #febe01;
+}
+
+a {
+  color: #332200;
+  background: #febe01;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
